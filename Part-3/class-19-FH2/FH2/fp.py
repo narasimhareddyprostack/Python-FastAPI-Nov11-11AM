@@ -1,0 +1,6 @@
+fp=open('emp.txt','r')
+print(fp.name)
+print(fp.mode)
+print(fp.readable())
+print(fp.writable())
+print(fp.closed)

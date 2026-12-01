@@ -1,0 +1,12 @@
+E001, Maya Chen, Human Resources, HR Manager
+E002, Liam Patel, Engineering, Software Developer
+E003, Sofia Garcia, Finance, Financial Analyst
+E004, Noah Kim, Marketing, Marketing Coordinator
+E001, Maya Chen, Human Resources, HR Manager
+E002, Liam Patel, Engineering, Software Developer
+E003, Sofia Garcia, Finance, Financial Analyst
+E004, Noah Kim, Marketing, Marketing Coordinator
+E001, Maya Chen, Human Resources, HR Manager
+E002, Liam Patel, Engineering, Software Developer
+E003, Sofia Garcia, Finance, Financial Analyst
+E004, Noah Kim, Marketing, Marketing Coordinator
