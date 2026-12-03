@@ -1,0 +1,5 @@
+[{"mid": 1, "name": "Jailer1", "avail": true, "discount": null}, 
+{"mid": 2, "name": "Jailer2", "avail": true, "discount": null},
+ {"mid": 3, "name": "Jailer3", "avail": false, "discount": null},
+  {"mid": 4, "name": "Jailer4", "avail": false, "discount": null},
+   {"mid": 5, "name": "Jailer5", "avail": false, "discount": null}]
