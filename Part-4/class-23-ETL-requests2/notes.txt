@@ -1,0 +1,11 @@
+Usage :fetch all products
+Rest API URL:https://dummyjson.com/products
+Method Type:GET
+Required Fields:None
+
+#ETL
+invoke Rest API and 
+write beauty products data(pid,pname,price,category)
+into 
+a)new json file(products.json)
+b)new csv file(products.csv)

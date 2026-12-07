@@ -1,0 +1,7 @@
+Rest API -1
+-----------
+usage: fetch all users
+API URL:https://jsonplaceholder.typicode.com/users
+Method Type:GET
+Required Fields:None
+Access Type:Public
