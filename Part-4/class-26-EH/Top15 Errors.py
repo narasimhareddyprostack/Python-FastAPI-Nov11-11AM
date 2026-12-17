@@ -1,0 +1,14 @@
+SyntaxError
+NameError
+IndentationError
+IndexError
+TypeError
+ValueError
+AttributeError
+ArithmeticError
+ZeroDivisionError
+FileNotFoundError
+FileExistsError
+KeyError
+TabError
+RuntimeError

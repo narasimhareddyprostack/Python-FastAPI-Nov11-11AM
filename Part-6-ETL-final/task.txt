@@ -1,0 +1,16 @@
+Task 3:
+--------------------------------------------
+REST URL: https://dummyjson.com/products
+Method Method:GET
+Access Type:Public
+Required Fields: None
+
+1. Extract Data: from Rest API/FS/DB/Cloud
+2. Tranform - Based on Required.
+   beauty products(pid,pname,price,categroy,rating)
+3. Load into
+1)product.csv file
+2)product.json file
+3)mysql Product table
+4)MongoDB Product collection.
+Note: with Error handling options
